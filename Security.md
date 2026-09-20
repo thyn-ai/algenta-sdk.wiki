@@ -32,7 +32,7 @@ What to expect: acknowledgement within 3 business days, initial assessment and s
 **Out of scope for this repository** (redirect privately to `security@algenta.ai`):
 
 - The private control-plane license-issuance service
-- Algenta Engine entitlement/license enforcement itself
+- Algenta engine entitlement/license enforcement itself
 - Any private activation or relay infrastructure
 
 ## The trust boundary

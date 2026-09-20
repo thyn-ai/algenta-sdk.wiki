@@ -1,6 +1,6 @@
 # Algenta SDK Wiki
 
-Official documentation for the Python and TypeScript SDKs of [Algenta](https://algenta.ai) — the governed AI decision engine. Source: [thyn-ai/algenta-sdk](https://github.com/thyn-ai/algenta-sdk) (Apache-2.0). Hosted product docs: [docs.algenta.ai](https://docs.algenta.ai).
+Python and TypeScript client libraries for [Algenta](https://algenta.ai) — self-hosted building blocks for AI applications. Source: [thyn-ai/algenta-sdk](https://github.com/thyn-ai/algenta-sdk) (Apache-2.0). Hosted product docs: [docs.algenta.ai](https://docs.algenta.ai).
 
 Algenta runs every workload under an explicit execution policy, and every consequential action is attributable: governed data queries, Monte Carlo simulations, decision memory with execution receipts, agent runs with human-in-the-loop approvals, managed connectors, and a full audit trail — enforced by the engine, never by client-side convention.
 
