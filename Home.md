@@ -68,6 +68,6 @@ Four governed tool profiles (`observe` → `govern` → `execute` → `full`) de
 
 ## Ecosystem
 
-- [thyn-ai/algenta-sdk](https://github.com/thyn-ai/algenta-sdk) — this repo: Python + TypeScript SDKs, examples, release metadata
-- [thyn-ai/algenta-integrations](https://github.com/thyn-ai/algenta-integrations) — LangChain, LlamaIndex, pydantic-ai, MCP, n8n and more, built on these SDKs
+- [thyn-ai/algenta-sdk](https://github.com/thyn-ai/algenta-sdk) — this repo: Python + TypeScript SDKs, the `algenta-mcp` MCP server ([`packages/mcp/algenta_mcp`](https://github.com/thyn-ai/algenta-sdk/tree/main/packages/mcp)), examples, release metadata
+- [thyn-ai/algenta-integrations](https://github.com/thyn-ai/algenta-integrations) — framework integrations (LangChain, LlamaIndex, pydantic-ai, n8n and more) built on these SDKs
 - [thyn-ai/mojo-kernels](https://github.com/thyn-ai/mojo-kernels) — standalone clean-room Mojo kernels (BM25, fuzzy search, electron-density grids) with drop-in Python/TS packages
